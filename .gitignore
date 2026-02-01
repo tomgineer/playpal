@@ -7,6 +7,13 @@
 *.dll
 *.so
 *.dylib
+/playpal
+/playpal.exe
+/bin/
+/dist/
+
+# Local scratch/notes
+.local/
 
 # Test binary, built with `go test -c`
 *.test
