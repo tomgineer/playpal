@@ -109,6 +109,8 @@ func (m *model) handleKey(msg tea.KeyMsg) (tea.Model, tea.Cmd) {
 		m.player.SeekRelative(-10 * time.Second)
 	case "right":
 		m.player.SeekRelative(10 * time.Second)
+	case " ", "space":
+		m.player.TogglePause()
 	case "enter":
 		return m.handleEnter()
 	}

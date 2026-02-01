@@ -34,6 +34,7 @@ Launch it from any folder that contains music files:
 - Esc or Ctrl+C: Quit
 - Up/Down or j/k: Move selection
 - Enter: Open folder or play selected file
+- Space: Pause/resume playback
 - Left/Right: Seek backward/forward 10 seconds
 - Letter (Windows): Jump to a drive (for example, press C for C:\)
 

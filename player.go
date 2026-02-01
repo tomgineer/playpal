@@ -84,6 +84,22 @@ func (p *Player) Stop() error {
 	return p.stopLocked()
 }
 
+// TogglePause toggles pause/resume for the active stream.
+func (p *Player) TogglePause() bool {
+	p.mu.Lock()
+	defer p.mu.Unlock()
+
+	if p.ctrl == nil {
+		return false
+	}
+
+	speaker.Lock()
+	p.ctrl.Paused = !p.ctrl.Paused
+	paused := p.ctrl.Paused
+	speaker.Unlock()
+	return paused
+}
+
 // SeekRelative jumps forward or backward by the provided duration.
 func (p *Player) SeekRelative(delta time.Duration) {
 	p.mu.Lock()

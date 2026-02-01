@@ -237,6 +237,7 @@ func renderHelpLine(m model) string {
 	sep := muted.Render("   ")
 	return keyStyle.Render("Esc") + muted.Render(" quit") +
 		sep + keyStyle.Render("Enter") + muted.Render(" play/open") +
+		sep + keyStyle.Render("Space") + muted.Render(" pause/resume") +
 		sep + keyStyle.Render("\u2191/\u2193") + muted.Render(" move") +
 		sep + keyStyle.Render("\u2190/\u2192") + muted.Render(" seek \u00b110s") +
 		sep + keyStyle.Render("Letter") + muted.Render(" jump drive")
